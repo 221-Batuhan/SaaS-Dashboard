@@ -114,6 +114,7 @@ src/
 4. Add tests if applicable
 5. Submit a pull request
 
-## License
+## Batuhan Açan
 
-This project is licensed under the ISC License.
+acan.batuhan34@gmail.com
+
